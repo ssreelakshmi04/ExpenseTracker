@@ -21,6 +21,7 @@ A full-stack application built with Python.
 ```
 ExpenseTracker/
 ├── Dockerfile
+├── README.md
 ├── app.py
 ├── docker-compose.yml
 ├── flask_run.log
